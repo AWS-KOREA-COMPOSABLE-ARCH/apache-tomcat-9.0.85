@@ -1,0 +1,680 @@
+2025-07-28 05:32:22.823 [main] INFO  o.s.web.context.ContextLoader - Root WebApplicationContext: initialization started
+2025-07-28 05:32:24.045 [main] INFO  o.s.web.context.ContextLoader - Root WebApplicationContext initialized in 1217 ms
+2025-07-28 05:32:24.093 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2025-07-28 05:32:25.646 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2025-07-28 05:32:26.064 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2Controller#getDocumentation(String, HttpServletRequest)]
+2025-07-28 05:32:26.081 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Context refreshed
+2025-07-28 05:32:26.104 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2025-07-28 05:32:26.141 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2025-07-28 05:32:26.445 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2352 ms
+2025-07-28 05:33:11.559 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 05:33:11.577 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: USER001(String), USER001(String)
+2025-07-28 05:33:11.603 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - <==      Total: 0
+2025-07-28 05:33:28.920 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 05:33:28.920 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: CUST001(String)
+2025-07-28 05:33:28.926 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 05:33:28.928 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 05:33:28.928 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: CUST001(String)
+2025-07-28 05:33:28.930 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:06:30.356 [main] INFO  o.s.web.context.ContextLoader - Root WebApplicationContext: initialization started
+2025-07-28 09:06:31.820 [main] INFO  o.s.web.context.ContextLoader - Root WebApplicationContext initialized in 1461 ms
+2025-07-28 09:06:31.873 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2025-07-28 09:06:33.320 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2025-07-28 09:06:33.703 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2Controller#getDocumentation(String, HttpServletRequest)]
+2025-07-28 09:06:33.726 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Context refreshed
+2025-07-28 09:06:33.749 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2025-07-28 09:06:33.785 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2025-07-28 09:06:34.103 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2230 ms
+2025-07-28 09:08:15.080 [http-nio-8080-exec-2] INFO  c.m.user.controller.UserController - Login attempt for user: z5a8ey3q
+2025-07-28 09:08:15.136 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:15.152 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: z5a8ey3q(String)
+2025-07-28 09:08:15.168 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 0
+2025-07-28 09:08:15.170 [http-nio-8080-exec-2] WARN  c.m.user.controller.UserController - Invalid credentials for user: z5a8ey3q
+2025-07-28 09:08:36.084 [http-nio-8080-exec-4] INFO  c.m.user.controller.UserController - User signup request for: l5n7p322
+2025-07-28 09:08:36.093 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.existsUser - ==>  Preparing: SELECT COUNT(*) FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:36.093 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.existsUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:36.097 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.existsUser - <==      Total: 1
+2025-07-28 09:08:36.193 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.insertUser - ==>  Preparing: INSERT INTO TB_USER(USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, CREATED_DATE, UPDATED_DATE) VALUES(?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-07-28 09:08:36.195 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.insertUser - ==> Parameters: l5n7p322(String), $2a$10$eiuOLvdynpDSFFursWIyP.8LO4fFNMeTIrAbQw8dDPHw/aHcVAzDS(String), 75slJ1x1e9Dxzy7s1OcElg==(String), (String), 강지진(String), ACTIVE(String)
+2025-07-28 09:08:36.195 [http-nio-8080-exec-4] DEBUG c.m.u.r.UserRepository.insertUser - <==    Updates: 1
+2025-07-28 09:08:36.808 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:36.808 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:36.809 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:37.921 [http-nio-8080-exec-6] INFO  c.m.user.controller.UserController - Login attempt for user: l5n7p322
+2025-07-28 09:08:37.923 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:37.923 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:37.926 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:08:38.045 [http-nio-8080-exec-6] INFO  c.m.user.controller.UserController - Login successful for user: l5n7p322
+2025-07-28 09:08:38.077 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:38.078 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:38.080 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:08:38.144 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:38.144 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:38.145 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:38.911 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:38.911 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:38.912 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:08:39.287 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:39.288 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:39.288 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:40.458 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:40.459 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:40.460 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:40.486 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:08:40.487 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:40.488 [http-nio-8080-exec-2] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:08:42.935 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:42.936 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:42.936 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:42.937 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.insertCustomer - ==>  Preparing: INSERT INTO TB_CSTM(CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR) values (?, ?, ?, ?, ?, ?)
+2025-07-28 09:08:42.937 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.insertCustomer - ==> Parameters: l5n7p322(String), 강지진(String), 45(String), M(String), 010-5271-0521(String), 인천시 중구 동작대로 12번지(String)
+2025-07-28 09:08:42.938 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.insertCustomer - <==    Updates: 1
+2025-07-28 09:08:42.942 [http-nio-8080-exec-3] DEBUG c.m.t.r.T.insertTransferLimit - ==>  Preparing: INSERT INTO TB_TRNF_LMT(CSTM_ID, ONE_TM_TRNF_LMT, ONE_DY_TRNF_LMT) VALUES(?, ?, ?)
+2025-07-28 09:08:42.943 [http-nio-8080-exec-3] DEBUG c.m.t.r.T.insertTransferLimit - ==> Parameters: l5n7p322(String), 500000000(Long), 500000000(Long)
+2025-07-28 09:08:42.943 [http-nio-8080-exec-3] DEBUG c.m.t.r.T.insertTransferLimit - <==    Updates: 1
+2025-07-28 09:08:44.989 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:44.989 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:44.989 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:45.018 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:45.018 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:45.019 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:45.022 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:45.022 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:45.025 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:08:45.327 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:08:45.327 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:08:45.332 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 0
+2025-07-28 09:08:46.106 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:08:46.106 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:08:46.109 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:08:46.138 [http-nio-8080-exec-8] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:08:46.138 [http-nio-8080-exec-8] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:08:46.142 [http-nio-8080-exec-8] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:08:53.101 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 09:08:53.102 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:08:53.103 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccount - <==      Total: 0
+2025-07-28 09:08:53.103 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:53.104 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:53.104 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:53.105 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:53.105 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:53.105 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:08:53.106 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertAccount - ==>  Preparing: INSERT INTO TB_ACNT(ACNT_NO, CSTM_ID, CSTM_NM, ACNT_NM, NEW_DTM) VALUES(?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 09:08:53.106 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertAccount - ==> Parameters: 52207867458327(String), l5n7p322(String), 강지진(String), 자유적금(String)
+2025-07-28 09:08:53.107 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertAccount - <==    Updates: 1
+2025-07-28 09:08:53.107 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==>  Preparing: SELECT COALESCE(MAX(SEQ), 0) + 1 FROM TB_TRNS_HST WHERE ACNT_NO = ?
+2025-07-28 09:08:53.108 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==> Parameters: 52207867458327(String)
+2025-07-28 09:08:53.108 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - <==      Total: 1
+2025-07-28 09:08:53.129 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==>  Preparing: INSERT INTO TB_TRNS_HST(ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM) VALUES(?, 1, ?, ?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 09:08:53.129 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==> Parameters: 52207867458327(String), D(String), 1(String), 0(Long), 0(Long), Yeoksam Main Branch(String)
+2025-07-28 09:08:53.130 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.insertTransactionHistoryData - <==    Updates: 1
+2025-07-28 09:08:54.809 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:54.809 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:54.809 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:54.836 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:54.836 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:54.837 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:08:54.838 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:08:54.838 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:08:54.839 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:08:54.845 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:08:54.846 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:08:54.847 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:08:54.874 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:08:54.874 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:08:54.875 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:08:54.901 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:08:54.901 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:08:54.902 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 1
+2025-07-28 09:08:58.029 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:08:58.029 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:08:58.030 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:08:58.052 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:08:58.052 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:08:58.053 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:00.025 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 09:09:00.025 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:00.026 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 09:09:04.219 [http-nio-8080-exec-8] INFO  c.m.account.service.AccountService - Deposit request - Account: 52207867458327, Amount: 100000
+2025-07-28 09:09:04.219 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 09:09:04.220 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:04.221 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 09:09:04.221 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:09:04.222 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:04.222 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:09:04.223 [http-nio-8080-exec-8] INFO  c.m.account.service.AccountService - Current balance for account 52207867458327: 0
+2025-07-28 09:09:04.223 [http-nio-8080-exec-8] INFO  c.m.account.service.AccountService - Creating transaction history: TransactionHistory(acntNo=52207867458327, seq=0, divCd=D, stsCd=1, trnsAmt=100000, acntBlnc=100000, trnsBrnch=, trnsDtm=2025-07-28T09:09:04.212Z)
+2025-07-28 09:09:04.231 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==>  Preparing: SELECT COALESCE(MAX(SEQ), 0) + 1 FROM TB_TRNS_HST WHERE ACNT_NO = ?
+2025-07-28 09:09:04.232 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==> Parameters: 52207867458327(String)
+2025-07-28 09:09:04.233 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - <==      Total: 1
+2025-07-28 09:09:04.234 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==>  Preparing: INSERT INTO TB_TRNS_HST(ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM) VALUES(?, 2, ?, ?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 09:09:04.234 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==> Parameters: 52207867458327(String), D(String), 1(String), 100000(Long), 100000(Long), (String)
+2025-07-28 09:09:04.235 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.insertTransactionHistoryData - <==    Updates: 1
+2025-07-28 09:09:04.235 [http-nio-8080-exec-8] INFO  c.m.account.service.AccountService - Transaction history created with result: 1
+2025-07-28 09:09:04.235 [http-nio-8080-exec-8] INFO  c.m.account.service.AccountService - Deposit completed successfully: TransactionResult(acntNo=52207867458327, seq=2, formerBlnc=0, trnsAmt=100000, acntBlnc=100000)
+2025-07-28 09:09:05.369 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:05.370 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:05.370 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:05.401 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:05.401 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:05.402 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:05.403 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:05.403 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:05.404 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:09:05.409 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:05.410 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:05.411 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:05.437 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:09:05.437 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:05.438 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:09:05.473 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:09:05.473 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:09:05.474 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 09:09:09.235 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:09.235 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:09.237 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:09.265 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:09.266 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:09.267 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:11.411 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 09:09:11.411 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:11.413 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 09:09:15.213 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:09:15.213 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:15.214 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:09:15.214 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==>  Preparing: SELECT COALESCE(MAX(SEQ), 0) + 1 FROM TB_TRNS_HST WHERE ACNT_NO = ?
+2025-07-28 09:09:15.214 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==> Parameters: 52207867458327(String)
+2025-07-28 09:09:15.215 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - <==      Total: 1
+2025-07-28 09:09:15.215 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==>  Preparing: INSERT INTO TB_TRNS_HST(ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM) VALUES(?, 3, ?, ?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 09:09:15.215 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==> Parameters: 52207867458327(String), W(String), 1(String), 1000(Long), 99000(Long), (String)
+2025-07-28 09:09:15.216 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.insertTransactionHistoryData - <==    Updates: 1
+2025-07-28 09:09:16.232 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:16.232 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:16.233 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:16.272 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:16.273 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:16.273 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:16.274 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:16.275 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:16.276 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:09:16.277 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:16.277 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:16.280 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:16.310 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:09:16.311 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:16.312 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:09:16.337 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:09:16.338 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:09:16.339 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 3
+2025-07-28 09:09:23.974 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:23.974 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:23.975 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:24.498 [http-nio-8080-exec-4] DEBUG c.m.t.r.T.selectTransferLimit - ==>  Preparing: SELECT CSTM_ID, ONE_TM_TRNF_LMT, ONE_DY_TRNF_LMT FROM TB_TRNF_LMT WHERE CSTM_ID = ?
+2025-07-28 09:09:24.498 [http-nio-8080-exec-4] DEBUG c.m.t.r.T.selectTransferLimit - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:24.499 [http-nio-8080-exec-4] DEBUG c.m.t.r.T.selectTransferLimit - <==      Total: 1
+2025-07-28 09:09:24.505 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:24.505 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:24.507 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:24.533 [http-nio-8080-exec-6] DEBUG c.m.t.r.T.selectTransferLimit - ==>  Preparing: SELECT CSTM_ID, ONE_TM_TRNF_LMT, ONE_DY_TRNF_LMT FROM TB_TRNF_LMT WHERE CSTM_ID = ?
+2025-07-28 09:09:24.533 [http-nio-8080-exec-6] DEBUG c.m.t.r.T.selectTransferLimit - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:24.534 [http-nio-8080-exec-6] DEBUG c.m.t.r.T.selectTransferLimit - <==      Total: 1
+2025-07-28 09:09:27.167 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 09:09:27.167 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:27.168 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 09:09:44.701 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:44.702 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:44.702 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:44.740 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:44.740 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:44.741 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:09:44.742 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:09:44.742 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:09:44.744 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:09:44.753 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:09:44.753 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:09:44.755 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:09:44.781 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:09:44.782 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:09:44.782 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:09:44.812 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:09:44.812 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:09:44.813 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 3
+2025-07-28 09:33:48.673 [http-nio-8080-exec-6] INFO  c.m.user.controller.UserController - Login attempt for user: l5n7p322
+2025-07-28 09:33:48.674 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:33:48.674 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:48.676 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:33:48.766 [http-nio-8080-exec-6] INFO  c.m.user.controller.UserController - Login successful for user: l5n7p322
+2025-07-28 09:33:48.805 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:33:48.805 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:48.806 [http-nio-8080-exec-7] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:33:49.258 [http-nio-8080-exec-8] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:33:49.258 [http-nio-8080-exec-8] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.259 [http-nio-8080-exec-8] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:33:49.313 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:49.313 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.314 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:33:49.393 [http-nio-8080-exec-10] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:33:49.394 [http-nio-8080-exec-10] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.395 [http-nio-8080-exec-10] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:33:49.805 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:49.805 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.806 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:33:49.850 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:49.850 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.852 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:33:49.853 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:49.853 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:49.854 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:33:50.084 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:33:50.084 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:33:50.087 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:33:50.112 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:33:50.112 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:33:50.113 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:33:50.150 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:33:50.151 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:33:50.152 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 3
+2025-07-28 09:33:53.751 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:53.751 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:53.752 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:33:54.180 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:33:54.180 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: l5n7p322(String), l5n7p322(String)
+2025-07-28 09:33:54.181 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 09:33:54.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:54.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:54.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:33:54.207 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:33:54.207 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: l5n7p322(String)
+2025-07-28 09:33:54.207 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:33:54.233 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 09:33:54.233 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52207867458327(String), 52207867458327(String)
+2025-07-28 09:33:54.234 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 09:33:54.264 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 09:33:54.265 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52207867458327(String)
+2025-07-28 09:33:54.274 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 3
+2025-07-28 09:35:31.056 [http-nio-8080-exec-3] INFO  c.m.user.controller.UserController - User signup request for: nr50o57k
+2025-07-28 09:35:31.056 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.existsUser - ==>  Preparing: SELECT COUNT(*) FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:35:31.057 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.existsUser - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:31.057 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.existsUser - <==      Total: 1
+2025-07-28 09:35:31.137 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.insertUser - ==>  Preparing: INSERT INTO TB_USER(USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, CREATED_DATE, UPDATED_DATE) VALUES(?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-07-28 09:35:31.137 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.insertUser - ==> Parameters: nr50o57k(String), $2a$10$L63ZNxRjNCNZT06f60aU.es7av6Xs0XEm67jDVAGscOzCIItM2LT6(String), tWYXcY1UOcGUX3d6syjvWg==(String), (String), 윤수민(String), ACTIVE(String)
+2025-07-28 09:35:31.138 [http-nio-8080-exec-3] DEBUG c.m.u.r.UserRepository.insertUser - <==    Updates: 1
+2025-07-28 09:35:31.747 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:31.747 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:31.748 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:33.643 [http-nio-8080-exec-5] INFO  c.m.user.controller.UserController - Login attempt for user: nr50o57k
+2025-07-28 09:35:33.643 [http-nio-8080-exec-5] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:35:33.643 [http-nio-8080-exec-5] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:33.644 [http-nio-8080-exec-5] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:35:33.731 [http-nio-8080-exec-5] INFO  c.m.user.controller.UserController - Login successful for user: nr50o57k
+2025-07-28 09:35:33.755 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:35:33.756 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:33.756 [http-nio-8080-exec-6] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:35:33.821 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:33.821 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:33.822 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:34.610 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:34.610 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:34.611 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:35.086 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:35:35.086 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:35.087 [http-nio-8080-exec-9] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:35:35.610 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:35.611 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:35.611 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:35.639 [http-nio-8080-exec-1] DEBUG c.m.u.r.UserRepository.selectUser - ==>  Preparing: SELECT USER_ID, PASSWORD_HASH, SALT, EMAIL, NAME, STATUS, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_USER WHERE USER_ID = ?
+2025-07-28 09:35:35.639 [http-nio-8080-exec-1] DEBUG c.m.u.r.UserRepository.selectUser - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:35.640 [http-nio-8080-exec-1] DEBUG c.m.u.r.UserRepository.selectUser - <==      Total: 1
+2025-07-28 09:35:36.941 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:36.941 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:36.941 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:36.941 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.insertCustomer - ==>  Preparing: INSERT INTO TB_CSTM(CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR) values (?, ?, ?, ?, ?, ?)
+2025-07-28 09:35:36.942 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.insertCustomer - ==> Parameters: nr50o57k(String), 윤수민(String), 67(String), M(String), 019-2433-9409(String), 부산시 마포구 테헤란로 44번지(String)
+2025-07-28 09:35:36.942 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.insertCustomer - <==    Updates: 1
+2025-07-28 09:35:36.943 [http-nio-8080-exec-2] DEBUG c.m.t.r.T.insertTransferLimit - ==>  Preparing: INSERT INTO TB_TRNF_LMT(CSTM_ID, ONE_TM_TRNF_LMT, ONE_DY_TRNF_LMT) VALUES(?, ?, ?)
+2025-07-28 09:35:36.943 [http-nio-8080-exec-2] DEBUG c.m.t.r.T.insertTransferLimit - ==> Parameters: nr50o57k(String), 500000000(Long), 500000000(Long)
+2025-07-28 09:35:36.943 [http-nio-8080-exec-2] DEBUG c.m.t.r.T.insertTransferLimit - <==    Updates: 1
+2025-07-28 09:35:38.995 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:38.995 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:38.996 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:39.022 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:39.022 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:39.022 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 09:35:39.023 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 09:35:39.023 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 09:35:39.024 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 09:35:39.265 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 09:35:39.265 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 09:35:39.266 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 0
+2025-07-28 09:35:40.060 [http-nio-8080-exec-6] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:35:40.060 [http-nio-8080-exec-6] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:35:40.062 [http-nio-8080-exec-6] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:35:40.095 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:35:40.095 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:35:40.096 [http-nio-8080-exec-7] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:37:25.381 [http-nio-8080-exec-10] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:37:25.382 [http-nio-8080-exec-10] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:37:25.383 [http-nio-8080-exec-10] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:37:25.416 [http-nio-8080-exec-1] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:37:25.416 [http-nio-8080-exec-1] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:37:25.417 [http-nio-8080-exec-1] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:37:46.994 [http-nio-8080-exec-3] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:37:46.994 [http-nio-8080-exec-3] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:37:46.996 [http-nio-8080-exec-3] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 09:37:47.015 [http-nio-8080-exec-4] DEBUG c.m.p.r.P.selectAllProducts - ==>  Preparing: SELECT ID, NAME, DESCRIPTION, INTEREST_RATE, CURRENCY, TO_CHAR(CREATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS CREATED_DATE, TO_CHAR(UPDATED_DATE, 'YYYY-MM-DD HH24:MI:SS') AS UPDATED_DATE FROM TB_PRODUCT ORDER BY CREATED_DATE DESC
+2025-07-28 09:37:47.015 [http-nio-8080-exec-4] DEBUG c.m.p.r.P.selectAllProducts - ==> Parameters: 
+2025-07-28 09:37:47.016 [http-nio-8080-exec-4] DEBUG c.m.p.r.P.selectAllProducts - <==      Total: 8
+2025-07-28 10:52:22.081 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 10:52:22.082 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:22.083 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectAccount - <==      Total: 0
+2025-07-28 10:52:22.083 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:22.083 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:22.083 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 10:52:22.084 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:22.084 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:22.085 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 10:52:22.085 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertAccount - ==>  Preparing: INSERT INTO TB_ACNT(ACNT_NO, CSTM_ID, CSTM_NM, ACNT_NM, NEW_DTM) VALUES(?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 10:52:22.085 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertAccount - ==> Parameters: 52643230905624(String), nr50o57k(String), 윤수민(String), 자유적금(String)
+2025-07-28 10:52:22.087 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertAccount - <==    Updates: 1
+2025-07-28 10:52:22.087 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==>  Preparing: SELECT COALESCE(MAX(SEQ), 0) + 1 FROM TB_TRNS_HST WHERE ACNT_NO = ?
+2025-07-28 10:52:22.087 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==> Parameters: 52643230905624(String)
+2025-07-28 10:52:22.088 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - <==      Total: 1
+2025-07-28 10:52:22.088 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==>  Preparing: INSERT INTO TB_TRNS_HST(ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM) VALUES(?, 1, ?, ?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 10:52:22.089 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==> Parameters: 52643230905624(String), D(String), 1(String), 0(Long), 0(Long), Yeoksam Main Branch(String)
+2025-07-28 10:52:22.089 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.insertTransactionHistoryData - <==    Updates: 1
+2025-07-28 10:52:25.033 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:25.033 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:25.034 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 10:52:25.144 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:25.144 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:25.144 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 10:52:25.145 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:25.145 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:25.146 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 10:52:25.167 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 10:52:25.167 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 10:52:25.168 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 10:52:25.215 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 10:52:25.215 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:25.216 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 10:52:25.334 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 10:52:25.334 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 10:52:25.335 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 1
+2025-07-28 10:52:27.857 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 10:52:27.857 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 10:52:27.858 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 10:52:27.967 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 10:52:27.967 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 10:52:27.968 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 10:52:30.064 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 10:52:30.064 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:30.065 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 10:52:34.570 [http-nio-8080-exec-5] INFO  c.m.account.service.AccountService - Deposit request - Account: 52643230905624, Amount: 1000000
+2025-07-28 10:52:34.571 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccount - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE ACNT_NO = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND A.ACNT_NO = ?
+2025-07-28 10:52:34.571 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccount - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:34.572 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccount - <==      Total: 1
+2025-07-28 10:52:34.572 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 10:52:34.572 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:34.573 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 10:52:34.573 [http-nio-8080-exec-5] INFO  c.m.account.service.AccountService - Current balance for account 52643230905624: 0
+2025-07-28 10:52:34.573 [http-nio-8080-exec-5] INFO  c.m.account.service.AccountService - Creating transaction history: TransactionHistory(acntNo=52643230905624, seq=0, divCd=D, stsCd=1, trnsAmt=1000000, acntBlnc=1000000, trnsBrnch=, trnsDtm=2025-07-28T10:52:34.565Z)
+2025-07-28 10:52:34.573 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==>  Preparing: SELECT COALESCE(MAX(SEQ), 0) + 1 FROM TB_TRNS_HST WHERE ACNT_NO = ?
+2025-07-28 10:52:34.573 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - ==> Parameters: 52643230905624(String)
+2025-07-28 10:52:34.574 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData!selectKey - <==      Total: 1
+2025-07-28 10:52:34.574 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==>  Preparing: INSERT INTO TB_TRNS_HST(ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM) VALUES(?, 2, ?, ?, ?, ?, ?, TO_CHAR(CURRENT_TIMESTAMP,'YYYY-MM-DD HH24:MI:SS'))
+2025-07-28 10:52:34.574 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData - ==> Parameters: 52643230905624(String), D(String), 1(String), 1000000(Long), 1000000(Long), (String)
+2025-07-28 10:52:34.575 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.insertTransactionHistoryData - <==    Updates: 1
+2025-07-28 10:52:34.575 [http-nio-8080-exec-5] INFO  c.m.account.service.AccountService - Transaction history created with result: 1
+2025-07-28 10:52:34.575 [http-nio-8080-exec-5] INFO  c.m.account.service.AccountService - Deposit completed successfully: TransactionResult(acntNo=52643230905624, seq=2, formerBlnc=0, trnsAmt=1000000, acntBlnc=1000000)
+2025-07-28 10:52:35.522 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:35.522 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:35.522 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 10:52:35.628 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:35.628 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:35.628 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 10:52:35.629 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 10:52:35.629 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 10:52:35.629 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 10:52:35.646 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 10:52:35.646 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 10:52:35.647 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 10:52:35.686 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 10:52:35.686 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 10:52:35.686 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 10:52:35.732 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 10:52:35.732 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 10:52:35.733 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:01:34.506 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:01:34.506 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:01:34.506 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:01:34.899 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:01:34.899 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:01:34.899 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:01:34.900 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:01:34.900 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:01:34.901 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:01:34.927 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:01:34.928 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:01:34.928 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:01:34.976 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:01:34.977 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:01:34.977 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:01:35.019 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:01:35.019 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:01:35.019 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:02:48.027 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:48.027 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:48.028 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:02:48.418 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:48.418 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:48.418 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:02:48.419 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:48.419 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:48.421 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:02:48.442 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:02:48.442 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:02:48.443 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:02:48.585 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:02:48.586 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:02:48.586 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:02:48.621 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:02:48.621 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:02:48.621 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:02:53.698 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:53.698 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:53.698 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:02:53.830 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:53.830 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:53.831 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:02:53.832 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:02:53.832 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:02:53.832 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:02:53.842 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:02:53.842 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:02:53.843 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:02:53.883 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:02:53.883 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:02:53.884 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:02:53.926 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:02:53.927 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:02:53.927 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:01.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:01.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:01.206 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:01.271 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:01.271 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:01.272 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:01.276 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:01.276 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:01.276 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:01.277 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:01.277 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:01.278 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:01.318 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:01.318 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:01.318 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:01.363 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:01.363 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:01.364 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:08.412 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:08.412 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:08.412 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:08.465 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:08.465 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:08.465 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:08.468 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:08.469 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:08.469 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:08.469 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:08.469 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:08.470 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:08.512 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:08.512 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:08.512 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:08.557 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:08.557 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:08.558 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:13.936 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:13.937 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:13.937 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:13.987 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:13.987 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:13.988 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:13.988 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:13.988 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:13.989 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:13.994 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:13.994 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:13.995 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:14.042 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:14.043 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:14.043 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:14.078 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:14.078 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:14.079 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:18.865 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:18.865 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:18.865 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:18.915 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:18.915 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:18.915 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:18.918 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:18.918 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:18.918 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:18.919 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:18.919 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:18.919 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:18.960 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:18.960 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:18.961 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:19.005 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:19.005 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:19.006 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:24.758 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:24.759 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:24.759 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:24.805 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:24.806 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:24.806 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:24.806 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:24.807 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:24.807 [http-nio-8080-exec-9] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:24.812 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:24.812 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:24.813 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:24.848 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:24.848 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:24.848 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:24.891 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:24.891 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:24.891 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:03:32.477 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:32.478 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:32.478 [http-nio-8080-exec-3] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:32.531 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:32.531 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:32.531 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:03:32.532 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:03:32.532 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:03:32.532 [http-nio-8080-exec-4] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:03:32.546 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:03:32.546 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:03:32.547 [http-nio-8080-exec-5] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:03:32.586 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:03:32.587 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:03:32.587 [http-nio-8080-exec-6] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:03:32.628 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:03:32.628 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:03:32.628 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:08:28.756 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:28.757 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:28.757 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:29.242 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:29.242 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:29.243 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:29.243 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:29.243 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:29.244 [http-nio-8080-exec-1] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:08:29.599 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:08:29.600 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:08:29.600 [http-nio-8080-exec-2] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:08:30.038 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:08:30.038 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:08:30.038 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:08:30.091 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:08:30.091 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:08:30.092 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:08:35.163 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:35.163 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:35.164 [http-nio-8080-exec-5] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:35.215 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:35.215 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:35.215 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:35.216 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:35.216 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:35.216 [http-nio-8080-exec-6] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:08:35.229 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:08:35.229 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:08:35.230 [http-nio-8080-exec-7] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:08:35.269 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:08:35.269 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:08:35.269 [http-nio-8080-exec-8] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:08:35.402 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:08:35.403 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:08:35.403 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:08:39.341 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:39.342 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:39.342 [http-nio-8080-exec-10] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:39.401 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:08:39.401 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:08:39.401 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:08:39.404 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:39.404 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:39.404 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:08:39.405 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:08:39.405 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:08:39.406 [http-nio-8080-exec-2] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:08:39.448 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:08:39.448 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:08:39.448 [http-nio-8080-exec-3] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:08:39.491 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:08:39.491 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:08:39.492 [http-nio-8080-exec-4] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2
+2025-07-28 11:12:41.925 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:12:41.925 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:12:41.925 [http-nio-8080-exec-7] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:12:42.448 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==>  Preparing: SELECT COUNT(*) FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:12:42.448 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:12:42.448 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.existsCustomer - <==      Total: 1
+2025-07-28 11:12:42.449 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==>  Preparing: SELECT CSTM_ID, CSTM_NM, CSTM_AGE, CSTM_GND, CSTM_PN, CSTM_ADR FROM TB_CSTM WHERE CSTM_ID = ?
+2025-07-28 11:12:42.449 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - ==> Parameters: nr50o57k(String)
+2025-07-28 11:12:42.449 [http-nio-8080-exec-8] DEBUG c.m.c.r.C.selectCustomer - <==      Total: 1
+2025-07-28 11:12:42.829 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==>  Preparing: SELECT A.ACNT_NO, A.CSTM_ID, A.CSTM_NM, A.ACNT_NM, A.NEW_DTM, H.ACNT_BLNC FROM TB_ACNT A , (SELECT ACNT_BLNC, ACNT_NO FROM TB_TRNS_HST H WHERE ACNT_NO IN (SELECT ACNT_NO FROM TB_ACNT WHERE CSTM_ID = ?) AND SEQ = (SELECT MAX(SEQ) FROM TB_TRNS_HST WHERE ACNT_NO = H.ACNT_NO AND STS_CD = '1')) H WHERE A.ACNT_NO = H.ACNT_NO AND CSTM_ID = ?
+2025-07-28 11:12:42.829 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - ==> Parameters: nr50o57k(String), nr50o57k(String)
+2025-07-28 11:12:42.829 [http-nio-8080-exec-9] DEBUG c.m.a.r.A.selectAccountList - <==      Total: 1
+2025-07-28 11:12:43.293 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==>  Preparing: SELECT ACNT_BLNC FROM TB_TRNS_HST WHERE ACNT_NO = ? AND SEQ = (SELECT COALESCE(MAX(SEQ),0) FROM TB_TRNS_HST WHERE ACNT_NO = ? AND STS_CD = '1')
+2025-07-28 11:12:43.293 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - ==> Parameters: 52643230905624(String), 52643230905624(String)
+2025-07-28 11:12:43.293 [http-nio-8080-exec-10] DEBUG c.m.a.r.A.selectCurrentAccountBalance - <==      Total: 1
+2025-07-28 11:12:43.344 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==>  Preparing: SELECT ACNT_NO, SEQ, DIV_CD, STS_CD, TRNS_AMT, ACNT_BLNC, TRNS_BRNCH, TRNS_DTM FROM TB_TRNS_HST WHERE ACNT_NO = ? ORDER BY ACNT_NO
+2025-07-28 11:12:43.344 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - ==> Parameters: 52643230905624(String)
+2025-07-28 11:12:43.344 [http-nio-8080-exec-1] DEBUG c.m.a.r.A.selectTransactionHistoryList - <==      Total: 2

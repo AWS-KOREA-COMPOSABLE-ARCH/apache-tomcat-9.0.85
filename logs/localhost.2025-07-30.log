@@ -1,0 +1,4 @@
+30-Jul-2025 04:05:37.678 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+30-Jul-2025 04:05:37.678 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+30-Jul-2025 04:05:37.684 INFO [main] org.apache.catalina.core.ApplicationContext.log Destroying Spring FrameworkServlet 'dispatcher'
+30-Jul-2025 04:05:37.699 INFO [main] org.apache.catalina.core.ApplicationContext.log Closing Spring root WebApplicationContext

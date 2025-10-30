@@ -1,0 +1,42 @@
+15-Jul-2025 05:32:50.680 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.85
+15-Jul-2025 05:32:50.686 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 08:28:07 UTC
+15-Jul-2025 05:32:50.686 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.85.0
+15-Jul-2025 05:32:50.686 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.1.141-155.222.amzn2023.x86_64
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/lib/jvm/java-17-amazon-corretto.x86_64
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.15+6-LTS
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Amazon.com Inc.
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/ec2-user/environment/apache-tomcat-9.0.85
+15-Jul-2025 05:32:50.687 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/ec2-user/environment/apache-tomcat-9.0.85
+15-Jul-2025 05:32:50.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+15-Jul-2025 05:32:50.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+15-Jul-2025 05:32:50.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+15-Jul-2025 05:32:50.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+15-Jul-2025 05:32:50.699 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/ec2-user/environment/apache-tomcat-9.0.85/conf/logging.properties
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+15-Jul-2025 05:32:50.700 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/ec2-user/environment/apache-tomcat-9.0.85
+15-Jul-2025 05:32:50.701 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/ec2-user/environment/apache-tomcat-9.0.85
+15-Jul-2025 05:32:50.701 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/ec2-user/environment/apache-tomcat-9.0.85/temp
+15-Jul-2025 05:32:50.703 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+15-Jul-2025 05:32:51.063 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+15-Jul-2025 05:32:51.090 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [650] milliseconds
+15-Jul-2025 05:32:51.143 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+15-Jul-2025 05:32:51.143 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.85]
+15-Jul-2025 05:32:51.150 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/ROOT]
+15-Jul-2025 05:32:51.453 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/ROOT] has finished in [302] ms
+15-Jul-2025 05:32:51.453 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/docs]
+15-Jul-2025 05:32:51.486 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/docs] has finished in [33] ms
+15-Jul-2025 05:32:51.486 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/examples]
+15-Jul-2025 05:32:51.772 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/examples] has finished in [286] ms
+15-Jul-2025 05:32:51.772 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/host-manager]
+15-Jul-2025 05:32:51.812 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/host-manager] has finished in [40] ms
+15-Jul-2025 05:32:51.813 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/manager]
+15-Jul-2025 05:32:51.846 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/ec2-user/environment/apache-tomcat-9.0.85/webapps/manager] has finished in [32] ms
+15-Jul-2025 05:32:51.854 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+15-Jul-2025 05:32:51.868 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [778] milliseconds

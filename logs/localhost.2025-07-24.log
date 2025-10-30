@@ -1,0 +1,32 @@
+24-Jul-2025 00:32:02.393 INFO [main] org.apache.catalina.core.ApplicationContext.log No Spring WebApplicationInitializer types detected on classpath
+24-Jul-2025 00:32:02.572 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring root WebApplicationContext
+24-Jul-2025 00:32:04.107 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring DispatcherServlet 'dispatcher'
+24-Jul-2025 00:32:06.864 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+24-Jul-2025 00:32:06.864 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+24-Jul-2025 00:32:06.865 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@e74903f')
+24-Jul-2025 01:22:50.835 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+24-Jul-2025 01:22:50.835 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+24-Jul-2025 01:22:50.842 INFO [main] org.apache.catalina.core.ApplicationContext.log Destroying Spring FrameworkServlet 'dispatcher'
+24-Jul-2025 01:22:50.857 INFO [main] org.apache.catalina.core.ApplicationContext.log Closing Spring root WebApplicationContext
+24-Jul-2025 02:19:48.186 INFO [main] org.apache.catalina.core.ApplicationContext.log No Spring WebApplicationInitializer types detected on classpath
+24-Jul-2025 02:19:48.362 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring root WebApplicationContext
+24-Jul-2025 02:19:49.970 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring DispatcherServlet 'dispatcher'
+24-Jul-2025 02:19:52.287 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+24-Jul-2025 02:19:52.288 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+24-Jul-2025 02:19:52.289 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@598acf89')
+24-Jul-2025 05:30:25.841 INFO [main] org.apache.catalina.core.ApplicationContext.log No Spring WebApplicationInitializer types detected on classpath
+24-Jul-2025 05:30:25.986 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring root WebApplicationContext
+24-Jul-2025 05:30:27.354 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring DispatcherServlet 'dispatcher'
+24-Jul-2025 05:30:29.562 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+24-Jul-2025 05:30:29.562 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+24-Jul-2025 05:30:29.563 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@296a6a10')
+24-Jul-2025 05:32:34.370 INFO [main] org.apache.catalina.core.ApplicationContext.log No Spring WebApplicationInitializer types detected on classpath
+24-Jul-2025 05:32:34.530 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring root WebApplicationContext
+24-Jul-2025 05:32:36.010 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring DispatcherServlet 'dispatcher'
+24-Jul-2025 05:32:38.193 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+24-Jul-2025 05:32:38.194 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+24-Jul-2025 05:32:38.194 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@296a6a10')
+24-Jul-2025 07:19:41.937 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+24-Jul-2025 07:19:41.937 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+24-Jul-2025 07:19:41.945 INFO [main] org.apache.catalina.core.ApplicationContext.log Destroying Spring FrameworkServlet 'dispatcher'
+24-Jul-2025 07:19:41.968 INFO [main] org.apache.catalina.core.ApplicationContext.log Closing Spring root WebApplicationContext
